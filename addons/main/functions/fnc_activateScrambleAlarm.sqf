@@ -1,5 +1,5 @@
 /*
- * Author: UKSFTA Team
+ * Author: TAG UK
  * Description: Activates a siren alarm on nearby loudspeaker objects.
  *
  * Parameter:
@@ -9,7 +9,7 @@
  * NOTHING
  *
  * Example:
- * [this] spawn UKSFTA_fnc_activateScrambleAlarm;
+ * [this] spawn TAG_fnc_activateScrambleAlarm;
  */
 private _target = _this select 0;
 

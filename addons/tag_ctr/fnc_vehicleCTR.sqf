@@ -5,18 +5,18 @@ _this spawn {
 
     private _vehName = vehicleVarName _veh;
 
-    private _detectRadius    = ["UKSFTA_CTR_" + _vehName + "_detectRadius", 300] call CBA_fnc_getSetting;
-    private _confirmTime     = ["UKSFTA_CTR_" + _vehName + "_confirmTime", 2] call CBA_fnc_getSetting;
-    private _requireLoS      = ["UKSFTA_CTR_" + _vehName + "_requireLoS", true] call CBA_fnc_getSetting;
-    private _approachSpeed   = ["UKSFTA_CTR_" + _vehName + "_approachSpeed", 90] call CBA_fnc_getSetting;
-    private _arrivalRadius   = ["UKSFTA_CTR_" + _vehName + "_arrivalRadius", 25] call CBA_fnc_getSetting;
-    private _dismountDelay   = ["UKSFTA_CTR_" + _vehName + "_dismountDelay", 0.3] call CBA_fnc_getSetting;
-    private _garrisonRadius  = ["UKSFTA_CTR_" + _vehName + "_garrisonRadius", 35] call CBA_fnc_getSetting;
-    private _postureCombat   = ["UKSFTA_CTR_" + _vehName + "_postureCombat", "COMBAT"] call CBA_fnc_getSetting;
-    private _postureHide     = ["UKSFTA_CTR_" + _vehName + "_postureHide", "STEALTH"] call CBA_fnc_getSetting;
-    private _teleport        = ["UKSFTA_CTR_" + _vehName + "_teleport", false] call CBA_fnc_getSetting;
-    private _coverSearchRadius = ["UKSFTA_CTR_" + _vehName + "_coverSearchRadius", 100] call CBA_fnc_getSetting;
-    private _coverTargetName = ["UKSFTA_CTR_" + _vehName + "_coverTarget", ""] call CBA_fnc_getSetting;
+    private _detectRadius    = ["TAG_CTR_" + _vehName + "_detectRadius", 300] call CBA_fnc_getSetting;
+    private _confirmTime     = ["TAG_CTR_" + _vehName + "_confirmTime", 2] call CBA_fnc_getSetting;
+    private _requireLoS      = ["TAG_CTR_" + _vehName + "_requireLoS", true] call CBA_fnc_getSetting;
+    private _approachSpeed   = ["TAG_CTR_" + _vehName + "_approachSpeed", 90] call CBA_fnc_getSetting;
+    private _arrivalRadius   = ["TAG_CTR_" + _vehName + "_arrivalRadius", 25] call CBA_fnc_getSetting;
+    private _dismountDelay   = ["TAG_CTR_" + _vehName + "_dismountDelay", 0.3] call CBA_fnc_getSetting;
+    private _garrisonRadius  = ["TAG_CTR_" + _vehName + "_garrisonRadius", 35] call CBA_fnc_getSetting;
+    private _postureCombat   = ["TAG_CTR_" + _vehName + "_postureCombat", "COMBAT"] call CBA_fnc_getSetting;
+    private _postureHide     = ["TAG_CTR_" + _vehName + "_postureHide", "STEALTH"] call CBA_fnc_getSetting;
+    private _teleport        = ["TAG_CTR_" + _vehName + "_teleport", false] call CBA_fnc_getSetting;
+    private _coverSearchRadius = ["TAG_CTR_" + _vehName + "_coverSearchRadius", 100] call CBA_fnc_getSetting;
+    private _coverTargetName = ["TAG_CTR_" + _vehName + "_coverTarget", ""] call CBA_fnc_getSetting;
     private _coverTarget = if (_coverTargetName isEqualTo "") then { objNull } else { missionNamespace getVariable _coverTargetName };
 
     private _grp = group driver _veh;

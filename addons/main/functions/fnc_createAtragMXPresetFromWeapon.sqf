@@ -1,5 +1,5 @@
 /*
- * Author: UKSFTA Team
+ * Author: TAG UK
  * Description: Generates and saves an ACE ATragMX preset based on the player's current weapon and ammo.
  *
  * Parameter:

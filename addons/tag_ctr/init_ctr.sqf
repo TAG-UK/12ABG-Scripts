@@ -1,5 +1,5 @@
 /*
-    UKSFTA Vehicle CTR - Init Script
+    TAG UK Vehicle CTR - Init Script
 
     This script is called from a game logic to initialize the vehicle CTR script for all configured vehicles.
 */
@@ -12,5 +12,5 @@ private _vehicleConfigs = [
 ];
 
 {
-    _x spawn compile preprocessFileLineNumbers "uksfta_ctr\fnc_vehicleCTR.sqf";
+    _x spawn compile preprocessFileLineNumbers "tag_ctr\fnc_vehicleCTR.sqf";
 } forEach _vehicleConfigs;

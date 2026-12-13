@@ -1,5 +1,5 @@
 /*
- * Author: UKSFTA Team
+ * Author: TAG UK
  * Description: Adds aircraft spawning actions to an object (e.g., a sign or console).
  *
  * Parameter:
@@ -9,7 +9,7 @@
  * NOTHING
  *
  * Example:
- * [this] call UKSFTA_fnc_addAircraftSpawnActions;
+ * [this] call TAG_fnc_addAircraftSpawnActions;
  */
 params [["_host", objNull, [objNull]]];
 
@@ -30,8 +30,8 @@ private _vehicle_list = [
 
 {
     _x params ["_display_name", "_vehicle_class"];
-    _host addAction [_display_name, { _this call UKSFTA_fnc_spawnVehicleAtMarker }, [_vehicle_class]];
+    _host addAction [_display_name, { _this call TAG_fnc_spawnVehicleAtMarker }, [_vehicle_class]];
 } forEach _vehicle_list;
 
-_host addAction ["<t color='#FF0000'>Load Weapon Preset To Atrag MX</t>", { _this call UKSFTA_fnc_generateAtragMXPresetFromCurrentWeapon }];
-_host addAction ["<t color='#FF0000'>Activate Alarm</t>", { _this call UKSFTA_fnc_activateScrambleAlarm }];
+_host addAction ["<t color='#FF0000'>Load Weapon Preset To Atrag MX</t>", { _this call TAG_fnc_generateAtragMXPresetFromCurrentWeapon }];
+_host addAction ["<t color='#FF0000'>Activate Alarm</t>", { _this call TAG_fnc_activateScrambleAlarm }];
