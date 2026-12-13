@@ -2,8 +2,8 @@
 #include "script_macros.hpp"
 
 class CfgPatches {
-    class UKSFTA_Scripts_Main {
-        name = "UKSF Task Force Alpha - Scripts Core";
+    class TAG_Scripts_Main {
+        name = "TAG UK | 12th Armoured Battlegroup - Scripts Core";
         units[] = {};
         weapons[] = {};
         requiredVersion = 2.02;
@@ -14,11 +14,11 @@ class CfgPatches {
 };
 
 class CfgFunctions {
-    class UKSFTA {
+    class TAG {
         class main {
-            tag = "UKSFTA";
+            tag = "TAG";
             class functions {
-                file = "z\uksfta\addons\main\functions";
+                file = "z\tag\addons\main\functions";
                 class activateScrambleAlarm;
                 class addAircraftSpawnActions;
                 class addAtragMXPresetLoadAction;

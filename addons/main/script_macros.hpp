@@ -1,4 +1,4 @@
-#define PREFIX UKSFTA
+#define PREFIX TAG
 #define SUBPREFIX scripts
 
 #include "script_version.hpp"

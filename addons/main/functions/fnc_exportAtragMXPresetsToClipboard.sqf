@@ -1,5 +1,5 @@
 /*
- * Author: UKSFTA Team
+ * Author: TAG UK
  * Description: Exports all saved ACE ATragMX presets to the system clipboard in a CSV-style format.
  *
  * Return:

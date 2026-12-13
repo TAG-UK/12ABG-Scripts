@@ -1,5 +1,5 @@
 /*
- * Author: UKSFTA Team
+ * Author: TAG UK
  * Description: Adds the scramble alarm activation action to an object.
  *
  * Parameter:
@@ -12,4 +12,4 @@ params [["_host", objNull, [objNull]]];
 
 if (isNull _host) exitWith {};
 
-_host addAction ["<t color='#FF0000'>Activate Alarm</t>", { _this call UKSFTA_fnc_activateScrambleAlarm }];
+_host addAction ["<t color='#FF0000'>Activate Alarm</t>", { _this call TAG_fnc_activateScrambleAlarm }];

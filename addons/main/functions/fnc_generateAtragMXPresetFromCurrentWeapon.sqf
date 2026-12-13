@@ -1,5 +1,5 @@
 /*
- * Author: UKSFTA Team
+ * Author: TAG UK
  * Description: Simplified ATragMX preset generator from current weapon.
  *
  * Parameter:

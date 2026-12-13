@@ -1,5 +1,5 @@
 /*
- * Author: UKSFTA Team
+ * Author: TAG UK
  * Description: Adds the AtragMX preset generation action to an object.
  *
  * Parameter:
@@ -12,4 +12,4 @@ params [["_host", objNull, [objNull]]];
 
 if (isNull _host) exitWith {};
 
-_host addAction ["<t color='#FF0000'>Load Weapon Preset To Atrag MX</t>", { _this call UKSFTA_fnc_generateAtragMXPresetFromCurrentWeapon }];
+_host addAction ["<t color='#FF0000'>Load Weapon Preset To Atrag MX</t>", { _this call TAG_fnc_generateAtragMXPresetFromCurrentWeapon }];

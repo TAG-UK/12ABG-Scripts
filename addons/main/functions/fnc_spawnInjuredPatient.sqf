@@ -1,5 +1,5 @@
 /*
- * Author: UKSFTA Team
+ * Author: TAG UK
  * Description: Spawns an injured patient unit for medical training.
  *
  * Parameter:

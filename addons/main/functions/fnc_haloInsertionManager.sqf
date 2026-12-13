@@ -1,5 +1,5 @@
 /*
- * Author: UKSFTA Team
+ * Author: TAG UK
  * Description: Manages HALO insertion procedures, including drop zones, altitude, and vehicle drops.
  *
  * Parameter:

@@ -1,5 +1,5 @@
 /*
- * Author: UKSFTA Team
+ * Author: TAG UK
  * Description: Spawns a vehicle at a random marker position from a list of marker names.
  *
  * Parameter:
